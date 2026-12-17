@@ -5,6 +5,12 @@ I study chemistry 👩‍🔬 and mathematics 🔢 to become a teacher 👩‍�
 
 ## What I'm working on
 👩‍💻 Currently, I'm learning Python and programming.
+```python
+import math
+
+print(math.log(math.e))  # ln(e) = 1.0
+```
+Everyone starts somewhere: $\ln(1) = 0$ 🌱
 
 ## Hobbies
 - 🏋️‍♀️ Lifting weights
