@@ -18,6 +18,8 @@ Everyone starts somewhere: $\ln(1) = 0$ 🌱
 - 🗺 Travelling
 
 ## Languages 🗣
-- 🇩🇪 German (native)
-- 🇫🇷 French (B2)
-- 🇬🇧 English (B2–C1)
+| Language | Level |
+|----------|-------|
+| 🇩🇪 German | native |
+| 🇫🇷 French | B2 |
+| 🇬🇧 English | B2–C1 |
