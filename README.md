@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+### aka $\ln(\text{krys})$ 🧮
 I'm a student 📚 based in 📍 Aachen, Germany.
 I study chemistry 👩‍🔬 and mathematics 🔢 to become a teacher 👩‍🏫.
 
