@@ -16,6 +16,7 @@ Everyone starts somewhere: $\ln(1) = 0$ 🌱
 - 🏋️‍♀️ Lifting weights
 - 📖 Reading
 - 🗺 Travelling
+- 🎾 Padel Tennis
 
 ## Languages 🗣
 | Language | Level |
