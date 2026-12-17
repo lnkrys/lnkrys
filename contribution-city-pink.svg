@@ -1,3 +1,4 @@
+
 """Baut contribution-city-pink.svg aus deinen GitHub-Contributions."""
 import json
 import os
@@ -108,3 +109,34 @@ text{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size
 if __name__ == "__main__":
     with open("contribution-city-pink.svg", "w", encoding="utf-8") as file:
         file.write(render(load_calendar()))
+
+name: Contribution City
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Stadt bauen
+        run: python3 generate_city.py
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+
+      - name: Speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add contribution-city-pink.svg
+          git diff --cached --quiet || git commit -m "Contribution City aktualisiert"
+          git push
+
