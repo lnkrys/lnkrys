@@ -23,3 +23,7 @@ Everyone starts somewhere: $\ln(1) = 0$ 🌱
 | 🇩🇪 German | native |
 | 🇫🇷 French | B2 |
 | 🇬🇧 English | B2–C1 |
+
+<p align="center">
+  <img src="./contribution-city-pink.svg" alt="Contribution City – meine GitHub-Aktivität der letzten 365 Tage" width="100%">
+</p>
