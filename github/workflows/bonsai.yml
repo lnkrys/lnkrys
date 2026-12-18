@@ -35,3 +35,4 @@ jobs:
             "${{ steps.bonsai.outputs.snapshot }}"
           git diff --cached --quiet || git commit -m "Grow bonsai"
           git push
+          
