@@ -17,17 +17,3 @@ Everyone starts somewhere: $\ln(1) = 0$ 🌱
   <img src="assets/bonsai-light.svg" width="600"
        alt="My GitHub bonsai" />
 </picture>
-
-## Hobbies
-- 🏋️‍♀️ Lifting weights
-- 📖 Reading
-- 🗺 Travelling
-- 🎾 Padel Tennis
-
-## Languages 🗣
-| Language | Level |
-|----------|-------|
-| 🇩🇪 German | native |
-| 🇫🇷 French | B2 |
-| 🇬🇧 English | B2–C1 |
-
