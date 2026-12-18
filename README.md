@@ -17,6 +17,7 @@ Everyone starts somewhere: $\ln(1) = 0$ 🌱
   <img src="assets/bonsai-light.svg" width="600"
        alt="My GitHub bonsai" />
 </picture>
+
 ## Hobbies
 - 🏋️‍♀️ Lifting weights
 - 📖 Reading
