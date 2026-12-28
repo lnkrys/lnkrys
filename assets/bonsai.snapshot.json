@@ -4,9 +4,9 @@
   "account_id": 184935009,
   "range": {
     "from": "2024-01-01",
-    "to": "2026-12-20"
+    "to": "2026-12-27"
   },
-  "observed_on": "2026-12-20",
+  "observed_on": "2026-12-27",
   "collected_with": "gitbonsai 0.7.0",
   "language_colors": {},
   "days": [
